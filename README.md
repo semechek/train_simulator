@@ -2,7 +2,7 @@
 
 нажмите кнопку <>Code и Download ZIP
 
-распакуте
+распакуйте
 
 откройте файл train simulator.py
 
