@@ -6,3 +6,5 @@
 
 откройте файл train simulator.py
 
+или зайдите в realese и скачайте 
+
